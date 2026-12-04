@@ -64,14 +64,15 @@ se encuentran para construir identidades únicas.
 23. [Resultados y cumplimiento](#resultados)
 24. [Autora](#autora)
 
-### Documentación oficial — Wiki
 
-La documentación técnica y funcional se encuentra
-organizada en la Wiki oficial del repositorio.
+## 📚 Documentación del proyecto
+
+Toda la documentación técnica y funcional de Artfolio
+se encuentra disponible en la Wiki del repositorio.
 
 | Documento | Acceso |
 |---|---|
-| Documentación oficial | [Wiki Home](https://github.com/AndreaAN3/Artfolio/wiki) |
+| Wiki principal | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki) |
 | Requerimientos técnicos | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Requerimientos-tecnicos) |
 | Manual de instalación | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-instalacion) |
 | Manual de configuración | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-configuracion) |
@@ -80,7 +81,7 @@ organizada en la Wiki oficial del repositorio.
 | Manual de administrador | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-administrador) |
 | Guía de contribución | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Guia-de-contribucion) |
 | Roadmap | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Roadmap) |
-| Archivos de implementación | [Releases](https://github.com/AndreaAN3/Artfolio/releases) |
+
 
 ---
 
