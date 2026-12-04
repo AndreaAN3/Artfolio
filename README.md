@@ -65,22 +65,21 @@ se encuentran para construir identidades únicas.
 24. [Autora](#autora)
 
 
+
 ## 📚 Documentación del proyecto
 
-Toda la documentación técnica y funcional de Artfolio
-se encuentra disponible en la Wiki del repositorio.
+La documentación técnica y funcional de Artfolio se encuentra centralizada en la Wiki oficial del repositorio.
 
-| Documento | Acceso |
-|---|---|
-| Wiki principal | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki) |
-| Requerimientos técnicos | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Requerimientos-tecnicos) |
-| Manual de instalación | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-instalacion) |
-| Manual de configuración | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-configuracion) |
-| Manual de pruebas | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-pruebas) |
-| Manual de usuario final | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-usuario-final) |
-| Manual de administrador | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-administrador) |
-| Guía de contribución | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Guia-de-contribucion) |
-| Roadmap | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Roadmap) |
+| Documento | Descripción | Acceso |
+|---|---|---|
+| Wiki principal | Índice general de documentación | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki) |
+| Requerimientos técnicos | Tecnologías, versiones y dependencias | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/1.-Requerimientos%E2%80%90tecnicos) |
+| Manual de instalación | Preparación del ambiente e implementación | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/2.-Manual%E2%80%90de%E2%80%90instalacion) |
+| Manual de configuración | Configuración del servidor y base de datos | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/3.-Manual%E2%80%90de%E2%80%90configuracion) |
+| Manual de usuario final | Uso de las funcionalidades públicas | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/5.-Manual%E2%80%90de%E2%80%90usuario%E2%80%90final) |
+| Manual de administrador | Administración de perfiles, obras y enlaces | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/6.-Manual%E2%80%90de%E2%80%90administrador) |
+| Guía de contribución | Ramas, commits y Pull Requests | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/7.-Guia%E2%80%90de%E2%80%90contribucion) |
+| Roadmap | Mejoras y requerimientos futuros | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/8.-Roadmap) |
 
 
 ---
