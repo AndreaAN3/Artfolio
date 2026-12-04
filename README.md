@@ -24,6 +24,25 @@
 
 ## ♡ Tabla de contenidos
 
+
+### 📚 Documentación oficial
+
+La documentación técnica y los manuales de Artfolio
+se encuentran disponibles en la Wiki del repositorio.
+
+| Documento | Acceso |
+|---|---|
+| Documentación oficial | [Wiki](https://github.com/AndreaAN3/Artfolio/wiki) |
+| Requerimientos técnicos | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Requerimientos-tecnicos) |
+| Manual de instalación | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-instalacion) |
+| Manual de configuración | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-configuracion) |
+| Manual de pruebas | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-pruebas) |
+| Manual de usuario final | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-usuario-final) |
+| Manual de administrador | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Manual-de-administrador) |
+| Guía de contribución | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Guia-de-contribucion) |
+| Roadmap | [Consultar](https://github.com/AndreaAN3/Artfolio/wiki/Roadmap) |
+| Archivos de implementación | [GitHub Releases](https://github.com/AndreaAN3/Artfolio/releases) |
+
 1. [Resumen ejecutivo](#resumen)
 2. [Problema identificado](#problema)
 3. [Solución desarrollada](#solucion)
