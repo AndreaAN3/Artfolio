@@ -353,7 +353,6 @@ Artfolio/
 │               └── PasswordUtilTest.java
 └── README.md
 ```
-
 <a id="base-datos"></a>
 
 ## 8. 🌷 Base de datos
